@@ -1,0 +1,6 @@
+{
+  "name": "Safeenat-ul-Quran",
+  "description": "Complete Quran Majeed Android app for Idara Safeena Hussaini with Uthmani Arabic text, Maulana Fateh Muhammad Jalandhry Urdu translation, audio recitation, Duas & Azkar, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
